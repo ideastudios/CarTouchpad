@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Car Touchpad</string>
+    <string name="accessibility_service_label">Car Touchpad Service</string>
+    <string name="accessibility_service_description">Draws a floating cursor, mirrors the car screen, and injects cross-display touch gestures on car projection displays (Xiaomi CarWith, OPPO Car+, vivo Jovi InCar, Honor Auto, CarLife, etc.).</string>
+
+    <!-- Main Screen: Top Bar & Mode Tabs -->
+    <string name="status_connecting">Connecting</string>
+    <string name="status_unauthorized">No Access</string>
+    <string name="status_waiting_car">Waiting</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_fps_format">%d FPS</string>
+    <string name="tab_touchpad">Touchpad</string>
+    <string name="tab_mirror">Mirror</string>
+    <string name="cd_settings">Settings</string>
+
+    <!-- Main Screen: Bottom & Floating Controls -->
+    <string name="action_air_mouse">Air Mouse</string>
+    <string name="action_air_mouse_on">Air Mouse On</string>
+    <string name="action_phone_input">Keyboard</string>
+    <string name="action_recenter">Recenter</string>
+    <string name="action_fullscreen_landscape">Landscape</string>
+    <string name="action_portrait">Portrait</string>
+    <string name="input_hint">Type on phone, then tap Send…</string>
+    <string name="action_send">Send</string>
+    <string name="cd_close_input">Close input bar</string>
+
+    <!-- Main Screen: Toasts -->
+    <string name="toast_enable_accessibility">Please enable Accessibility Service in Settings first</string>
+    <string name="toast_enable_accessibility_top_right">Please tap Settings in the top-right corner to enable Accessibility Service</string>
+    <string name="toast_no_gyroscope">No gyroscope sensor detected on this phone</string>
+    <string name="toast_no_car_input_found">No car input box found. Please tap a search field on the car screen first</string>
+
+    <!-- Touchpad & Mirror Hints -->
+    <string name="hint_touchpad_idle">1-finger move · Tap click · 2-finger scroll · Pinch zoom</string>
+    <string name="hint_air_mouse_idle">Air Mouse on · Tap to click · Hold &amp; tilt phone to drag</string>
+    <string name="hint_air_mouse_down">Tap to click · Hold &amp; tilt phone to scroll/drag</string>
+    <string name="hint_air_mouse_dragging">Air Mouse dragging · Tilt phone to drag/scroll · Release to end</string>
+    <string name="hint_single_finger">Single-finger control</string>
+    <string name="hint_two_finger">Two-finger gesture</string>
+    <string name="hint_two_finger_pinch">Pinch to zoom · Cursor locked</string>
+    <string name="hint_two_finger_drag">Two-finger drag/scroll · Cursor locked</string>
+    <string name="mirror_waiting_frame">Waiting for car display…</string>
+
+    <!-- Settings Screen -->
+    <string name="cd_back">Back</string>
+    <string name="settings_title">Settings &amp; Device</string>
+    <string name="section_connection_permissions">Connection &amp; Permissions</string>
+    <string name="device_status_placeholder">Accessibility: Disconnected\nCar Display: Not detected\nKeep-Alive: Standby</string>
+    <string name="system_compat_placeholder">Device: Checking…\nCar Profile: Auto\nComponents: Checking…</string>
+    <string name="btn_open_accessibility">Open Accessibility</string>
+    <string name="btn_refresh_displays">Refresh Displays</string>
+    <string name="btn_select_vendor_placeholder">Switch Car Profile (Auto)</string>
+    <string name="btn_select_vendor_format">Switch Car Profile (%s)</string>
+    <string name="btn_accessibility_guide">Need help? View Accessibility Setup Guide ›</string>
+    <string name="status_service_connected">Connected ✓</string>
+    <string name="status_service_disconnected">Off (tap button below to enable)</string>
+    <string name="status_display_not_detected">No car projection display detected</string>
+    <string name="status_keep_alive_active">Active ✓ (protected while screen off)</string>
+    <string name="status_keep_alive_standby">Standby (auto-starts when app opened + Accessibility + Car connected)</string>
+    <string name="device_status_format">Accessibility: %1$s\nTarget Car Display: %2$s\nForeground Keep-Alive: %3$s</string>
+    <string name="btn_battery_optimization_off">Background Keep-Alive: Ignore Battery Optimization</string>
+    <string name="btn_battery_optimization_on">Background Keep-Alive: Battery Unrestricted ✓</string>
+    <string name="toast_battery_optimization_already_enabled">Battery optimization is already unrestricted</string>
+    <string name="toast_cannot_open_battery_settings">Unable to open battery optimization settings</string>
+
+    <!-- Foreground Keep-Alive Notification -->
+    <string name="keep_alive_channel_name">Car Projection Keep-Alive</string>
+    <string name="keep_alive_channel_desc">Keeps Car Touchpad alive while screen is off or locked during an active car projection session</string>
+    <string name="keep_alive_notification_title">Car Touchpad Active</string>
+    <string name="keep_alive_notification_text_connected">Connected to %1$s (%2$d×%3$d) · Tap to return</string>
+    <string name="keep_alive_notification_text_default">Car projection connected · Tap to return</string>
+    <string name="vendor_mode_auto_prefix">Auto · %s</string>
+    <string name="vendor_dialog_title">Select Car Projection Profile</string>
+    <string name="vendor_dialog_auto_format">Auto-detect (%s)</string>
+    <string name="vendor_dialog_oppo_note">%s (incl. OnePlus / realme)</string>
+    <string name="vendor_dialog_vivo_note">%s (incl. iQOO)</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="toast_cannot_open_accessibility">Unable to open system Accessibility settings</string>
+    <string name="toast_cannot_open_app_info">Unable to open App Info settings</string>
+
+    <!-- Settings: Appearance & Display -->
+    <string name="section_appearance">Appearance &amp; Display</string>
+    <string name="pref_theme_title">Theme</string>
+    <string name="pref_theme_desc">Dark mode uses a pure-black OLED touchpad to reduce glare and save battery at night</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_system">System</string>
+    <string name="pref_keep_screen_on_title">Keep Screen On</string>
+    <string name="pref_keep_screen_on_desc">Prevent the phone screen from sleeping while using Touchpad or Mirror mode</string>
+
+    <!-- Settings: Touchpad Preferences -->
+    <string name="section_touchpad_prefs">Touchpad Experience</string>
+    <string name="pref_cursor_size_title">Car Cursor Size</string>
+    <string name="cursor_size_small">Small</string>
+    <string name="cursor_size_medium">Medium (Rec.)</string>
+    <string name="cursor_size_large">Large</string>
+    <string name="pref_air_mouse_title">Gyro Air Mouse Sensitivity</string>
+    <string name="pref_air_mouse_desc">Tilt phone at any angle to aim the cursor, with vibration filtering and tap stabilization</string>
+    <string name="air_mouse_low">Low (Steady)</string>
+    <string name="air_mouse_medium">Medium (Rec.)</string>
+    <string name="air_mouse_high">High (Agile)</string>
+    <string name="pref_natural_scroll_title">Natural Two-Finger Scroll</string>
+    <string name="pref_natural_scroll_desc">Content follows finger movement direction (like Mac &amp; smartphones)</string>
+    <string name="pref_haptic_title">Haptic Feedback</string>
+    <string name="pref_haptic_desc">Subtle vibration when tapping or switching two-finger gestures</string>
+    <string name="pref_auto_ime_title">Auto-Pop Phone Keyboard</string>
+    <string name="pref_auto_ime_desc">Take over input automatically when tapping a car search box from the phone; native car taps are unaffected</string>
+
+    <!-- Settings: About & Updates -->
+    <string name="section_about_updates">About &amp; Updates</string>
+    <string name="pref_current_version_title">Current Version</string>
+    <string name="update_status_idle">Checks GitHub Releases only when you tap Check for Updates</string>
+    <string name="update_status_checking">Checking GitHub Releases…</string>
+    <string name="update_status_up_to_date">Up to date (v%1$s)</string>
+    <string name="update_status_available">New version available: v%1$s</string>
+    <string name="update_status_not_configured">GitHub repository not configured yet</string>
+    <string name="update_status_no_release">No published release found on GitHub</string>
+    <string name="update_status_rate_limited">GitHub API rate limit reached</string>
+    <string name="update_status_error">Update check failed</string>
+    <string name="btn_check_update">Check for Updates</string>
+    <string name="btn_checking_update">Checking…</string>
+    <string name="btn_open_releases">GitHub Releases</string>
+    <string name="update_dialog_title">New Version Available (v%1$s)</string>
+    <string name="update_dialog_version_line">Current: v%1$s  →  Latest: v%2$s</string>
+    <string name="update_dialog_apk_line">Package: %1$s (%2$s)</string>
+    <string name="update_dialog_no_notes">No release notes provided.</string>
+    <string name="update_action_download_apk">Download APK</string>
+    <string name="update_action_open_release">Open Release Page</string>
+    <string name="update_action_later">Later</string>
+    <string name="toast_already_up_to_date">You are already on the latest version (v%1$s)</string>
+    <string name="toast_cannot_open_browser">No browser app found to open the link</string>
+    <string name="update_not_configured_title">GitHub Repository Not Configured</string>
+    <string name="update_not_configured_message">Set GITHUB_REPO in app/build.gradle.kts to your GitHub repository (format: owner/repo), then rebuild the app.</string>
+    <string name="update_error_title">Unable to Check Updates</string>
+    <string name="update_no_release_message">No published GitHub Release was found yet (or the repository is private). You can open the Releases page in your browser to check.</string>
+    <string name="update_rate_limited_message">GitHub API rate limit exceeded. You can open the Releases page directly in your browser.</string>
+    <string name="update_network_error_message">Failed to reach GitHub: %1$s\n\nYou can also open the Releases page directly in your browser.</string>
+
+    <!-- Settings: Advanced & Diagnostics -->
+    <string name="section_diagnostics_collapsed">Advanced &amp; Diagnostics ▸</string>
+    <string name="section_diagnostics_expanded">Advanced &amp; Diagnostics ▾</string>
+    <string name="btn_test_click_center">Test Tap Center</string>
+    <string name="btn_clear_log">Clear Log</string>
+
+    <!-- Accessibility Setup Guide Bottom Sheet -->
+    <string name="guide_title">Accessibility Setup Guide</string>
+    <string name="guide_subtitle">Enable to draw the floating cursor, mirror the car screen, and inject touch gestures</string>
+    <string name="guide_step1_title">Allow Restricted Settings (Android 13+)</string>
+    <string name="guide_step1_body">If Android says “Restricted setting — for your security, this setting is currently unavailable”:\nTap [Open App Info] below → tap the top-right “⋮” menu (or scroll to the bottom) → select [Allow restricted settings] and verify your lock screen.</string>
+    <string name="guide_step2_title_default">Enable “Car Touchpad Service”</string>
+    <string name="guide_step2_title_format">Enable “Car Touchpad Service” (%s)</string>
+    <string name="guide_step2_body_default">Tap [Open Accessibility] below → go to [Downloaded apps / Installed services] → select [Car Touchpad Service] → toggle it on and confirm.</string>
+    <string name="guide_step2_body_xiaomi">Tap [Open Accessibility] below → go to [Downloaded apps] → select [Car Touchpad Service] → toggle it on and confirm after the countdown.</string>
+    <string name="guide_step2_body_oppo">Tap [Open Accessibility] below → go to [Downloaded apps] → select [Car Touchpad Service] → toggle it on and confirm permission.</string>
+    <string name="guide_step2_body_vivo">Tap [Open Accessibility] below → go to [Downloaded services] → select [Car Touchpad Service] → toggle it on and confirm.</string>
+    <string name="guide_step2_body_honor">Tap [Open Accessibility] below → go to [Installed services] → select [Car Touchpad Service] → toggle it on and confirm.</string>
+    <string name="guide_step2_body_samsung">Tap [Open Accessibility] below → go to [Installed apps] → select [Car Touchpad Service] → toggle it on and allow permission.</string>
+    <string name="guide_step3_title">Background Kill &amp; On-Demand Usage</string>
+    <string name="guide_step3_body">Swiping this app away from Recents causes Android/OEM systems to turn off Accessibility for security — this is normal; simply re-enable it the next time you need it.\nTo avoid re-enabling each time: set Battery Usage to “Unrestricted” in App Info, lock this app in Recents, and return to Home instead of swiping it away.</string>
+    <string name="guide_btn_app_info">Open App Info</string>
+    <string name="guide_btn_open_accessibility">Open Accessibility</string>
+
+    <!-- Vendor Profiles & Compatibility Summary -->
+    <string name="vendor_oppo">OPPO Car+</string>
+    <string name="vendor_vivo">vivo Jovi InCar</string>
+    <string name="vendor_xiaomi">Xiaomi CarWith</string>
+    <string name="vendor_honor">Honor Auto</string>
+    <string name="vendor_samsung">Samsung CarLink</string>
+    <string name="vendor_generic">Generic Android Car</string>
+
+    <string name="compat_tag_manual"> (Manual)</string>
+    <string name="compat_tag_auto"> (Auto)</string>
+    <string name="compat_device_line">Device: %1$s %2$s · Android %3$s (API %4$d)</string>
+    <string name="compat_vendor_line">Car Profile: %1$s%2$s</string>
+    <string name="compat_comp_none">Components: No known OEM car package found (generic display still supported)</string>
+    <string name="compat_comp_ready">Components: Ready ✓ (%s)</string>
+    <string name="compat_comp_status">Components: %s</string>
+    <string name="compat_status_disabled">%s (Disabled)</string>
+    <string name="compat_status_missing">%s (Not installed)</string>
+    <string name="compat_status_denied">%s (No permission)</string>
+    <string name="compat_list_separator">, </string>
+</resources>

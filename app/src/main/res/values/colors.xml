@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Theme Palette (Daytime Porcelain Cockpit) -->
+    <color name="bg_page">#F3F6FB</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_surface_elevated">#E8EEF8</color>
+    <color name="bg_touchpad">#FFFFFF</color>
+    <color name="border_subtle">#DCE4F0</color>
+    <color name="border_accent">#BFDBFE</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#5B677D</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- Smart-Cockpit Cobalt Blue Accent -->
+    <color name="accent_primary">#2563EB</color>
+    <color name="accent_soft">#1A2563EB</color>
+    <color name="accent_on_primary">#FFFFFF</color>
+
+    <!-- Semantic Status Colors -->
+    <color name="status_connected">#16A34A</color>
+    <color name="status_waiting">#D97706</color>
+    <color name="status_disconnected">#DC2626</color>
+
+    <color name="bg_input_field">#EEF2F8</color>
+    <color name="bg_log_box">#F8FAFC</color>
+    <color name="text_log">#0F766E</color>
+    <color name="ripple_color">#1F2563EB</color>
+    <color name="touchpad_grid_dot">#140F172A</color>
+</resources>

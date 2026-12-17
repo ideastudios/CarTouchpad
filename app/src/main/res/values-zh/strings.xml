@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">车屏触控</string>
+    <string name="accessibility_service_label">车屏触控服务</string>
+    <string name="accessibility_service_description">用于在车机投屏副屏（小米 CarWith、OPPO Car+、vivo Jovi InCar、荣耀车联、CarLife 等）上绘制悬浮光标、同屏直控并注入跨屏手势。</string>
+
+    <!-- Main Screen: Top Bar & Mode Tabs -->
+    <string name="status_connecting">待连接</string>
+    <string name="status_unauthorized">未授权</string>
+    <string name="status_waiting_car">待连车机</string>
+    <string name="status_connected">已连接</string>
+    <string name="status_fps_format">%d FPS</string>
+    <string name="tab_touchpad">触控板</string>
+    <string name="tab_mirror">同屏直控</string>
+    <string name="cd_settings">设置</string>
+
+    <!-- Main Screen: Bottom & Floating Controls -->
+    <string name="action_air_mouse">飞鼠</string>
+    <string name="action_air_mouse_on">飞鼠开</string>
+    <string name="action_phone_input">手机输入</string>
+    <string name="action_recenter">光标居中</string>
+    <string name="action_fullscreen_landscape">横屏全屏</string>
+    <string name="action_portrait">竖屏</string>
+    <string name="input_hint">在手机上输入完成后点发送…</string>
+    <string name="action_send">发送</string>
+    <string name="cd_close_input">关闭输入栏</string>
+
+    <!-- Main Screen: Toasts -->
+    <string name="toast_enable_accessibility">请先在设置中开启无障碍服务</string>
+    <string name="toast_enable_accessibility_top_right">请先点击右上角设置开启无障碍服务</string>
+    <string name="toast_no_gyroscope">当前手机未检测到陀螺仪传感器</string>
+    <string name="toast_no_car_input_found">未找到车机输入框，请先点击车机搜索框</string>
+
+    <!-- Touchpad & Mirror Hints -->
+    <string name="hint_touchpad_idle">单指移动 · 轻点点击 · 双指滑动 · 双指缩放</string>
+    <string name="hint_air_mouse_idle">飞鼠已开启 · 轻点点击 · 按住不动并转手机滑动</string>
+    <string name="hint_air_mouse_down">轻点点击 · 按住并转动手机滑动</string>
+    <string name="hint_air_mouse_dragging">飞鼠按住滑动中 · 转动手机拖动/滚动 · 松手结束</string>
+    <string name="hint_single_finger">单指控制</string>
+    <string name="hint_two_finger">双指手势</string>
+    <string name="hint_two_finger_pinch">双指捏合缩放 · 光标已锁定</string>
+    <string name="hint_two_finger_drag">双指滑动拖拽 · 光标已锁定</string>
+    <string name="mirror_waiting_frame">正在等待车机画面…</string>
+
+    <!-- Settings Screen -->
+    <string name="cd_back">返回</string>
+    <string name="settings_title">设置与设备</string>
+    <string name="section_connection_permissions">连接与权限</string>
+    <string name="device_status_placeholder">无障碍服务：未连接\n车机副屏：未检测到\n前台保活：待机</string>
+    <string name="system_compat_placeholder">设备系统：检测中…\n车联方案：自动识别\n投屏组件：检测中…</string>
+    <string name="btn_open_accessibility">开启无障碍服务</string>
+    <string name="btn_refresh_displays">刷新屏幕与组件</string>
+    <string name="btn_select_vendor_placeholder">切换车联适配方案（当前：自动识别）</string>
+    <string name="btn_select_vendor_format">切换车联适配方案（%s）</string>
+    <string name="btn_accessibility_guide">不知道怎么开启？查看无障碍开启教程 ›</string>
+    <string name="status_service_connected">已连接 ✓</string>
+    <string name="status_service_disconnected">未开启（点击下方按钮授权）</string>
+    <string name="status_display_not_detected">未检测到车机投屏副屏</string>
+    <string name="status_keep_alive_active">运行中 ✓（息屏/锁屏防清理）</string>
+    <string name="status_keep_alive_standby">待机（打开应用 + 无障碍 + 连接车联时自动开启）</string>
+    <string name="device_status_format">无障碍服务：%1$s\n目标车机屏：%2$s\n前台保活：%3$s</string>
+    <string name="btn_battery_optimization_off">后台防清理：去开启忽略电池优化</string>
+    <string name="btn_battery_optimization_on">后台防清理：已忽略电池优化 ✓</string>
+    <string name="toast_battery_optimization_already_enabled">已开启忽略电池优化，可在列表中查看</string>
+    <string name="toast_cannot_open_battery_settings">无法打开电池优化设置页面</string>
+
+    <!-- Foreground Keep-Alive Notification -->
+    <string name="keep_alive_channel_name">车联保活服务</string>
+    <string name="keep_alive_channel_desc">连接车联时保持触控板与无障碍服务在息屏/锁屏下不被系统清理</string>
+    <string name="keep_alive_notification_title">车屏触控运行中</string>
+    <string name="keep_alive_notification_text_connected">已连接 %1$s (%2$d×%3$d) · 点击返回触控板</string>
+    <string name="keep_alive_notification_text_default">已连接车联副屏 · 点击返回触控板</string>
+    <string name="vendor_mode_auto_prefix">自动识别 · %s</string>
+    <string name="vendor_dialog_title">选择车联适配方案</string>
+    <string name="vendor_dialog_auto_format">自动识别 (%s)</string>
+    <string name="vendor_dialog_oppo_note">%s (含一加/真我)</string>
+    <string name="vendor_dialog_vivo_note">%s (含 iQOO)</string>
+    <string name="action_cancel">取消</string>
+    <string name="toast_cannot_open_accessibility">无法打开系统无障碍设置</string>
+    <string name="toast_cannot_open_app_info">无法打开应用信息页面</string>
+
+    <!-- Settings: Appearance & Display -->
+    <string name="section_appearance">外观与显示</string>
+    <string name="pref_theme_title">主题模式</string>
+    <string name="pref_theme_desc">深色模式采用纯黑 OLED 触控区，夜间防眩光更省电</string>
+    <string name="theme_dark">深色模式</string>
+    <string name="theme_light">浅色模式</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="pref_keep_screen_on_title">保持屏幕常亮</string>
+    <string name="pref_keep_screen_on_desc">使用触控板和同屏时防止手机自动息屏</string>
+
+    <!-- Settings: Touchpad Preferences -->
+    <string name="section_touchpad_prefs">触控板体验</string>
+    <string name="pref_cursor_size_title">车机光标大小</string>
+    <string name="cursor_size_small">小</string>
+    <string name="cursor_size_medium">中 (推荐)</string>
+    <string name="cursor_size_large">大</string>
+    <string name="pref_air_mouse_title">陀螺仪飞鼠灵敏度</string>
+    <string name="pref_air_mouse_desc">任意握持角度转动手机移动车机光标，自带防抖与点击稳像</string>
+    <string name="air_mouse_low">低 (稳健)</string>
+    <string name="air_mouse_medium">中 (推荐)</string>
+    <string name="air_mouse_high">高 (敏捷)</string>
+    <string name="pref_natural_scroll_title">双指自然滚动</string>
+    <string name="pref_natural_scroll_desc">页面跟随手指移动方向（与 Mac / 手机一致）</string>
+    <string name="pref_haptic_title">触觉震动反馈</string>
+    <string name="pref_haptic_desc">盲操点击与切换双指手势时提供轻震提示</string>
+    <string name="pref_auto_ime_title">车机输入框自动弹手机键盘</string>
+    <string name="pref_auto_ime_desc">手机端点击车机搜索框时自动接管输入，车机原生操作不受影响</string>
+
+    <!-- Settings: About & Updates -->
+    <string name="section_about_updates">关于与更新</string>
+    <string name="pref_current_version_title">当前版本</string>
+    <string name="update_status_idle">仅在手动点击「检查更新」时访问 GitHub Releases</string>
+    <string name="update_status_checking">正在从 GitHub 检测最新版本…</string>
+    <string name="update_status_up_to_date">当前已是最新版本 (v%1$s)</string>
+    <string name="update_status_available">发现新版本：v%1$s</string>
+    <string name="update_status_not_configured">尚未配置 GitHub 仓库地址</string>
+    <string name="update_status_no_release">GitHub 暂无已发布的版本</string>
+    <string name="update_status_rate_limited">GitHub API 请求频率受限</string>
+    <string name="update_status_error">检查更新失败</string>
+    <string name="btn_check_update">检查更新</string>
+    <string name="btn_checking_update">检查中…</string>
+    <string name="btn_open_releases">GitHub 发布页</string>
+    <string name="update_dialog_title">发现新版本 (v%1$s)</string>
+    <string name="update_dialog_version_line">当前版本：v%1$s  →  最新版本：v%2$s</string>
+    <string name="update_dialog_apk_line">安装包：%1$s（%2$s）</string>
+    <string name="update_dialog_no_notes">暂无更新说明。</string>
+    <string name="update_action_download_apk">浏览器下载 APK</string>
+    <string name="update_action_open_release">打开发布页</string>
+    <string name="update_action_later">稍后再说</string>
+    <string name="toast_already_up_to_date">当前已是最新版本 (v%1$s)</string>
+    <string name="toast_cannot_open_browser">未找到可用的浏览器应用</string>
+    <string name="update_not_configured_title">尚未配置 GitHub 仓库</string>
+    <string name="update_not_configured_message">请先在 app/build.gradle.kts 中将 GITHUB_REPO 修改为你的 GitHub 仓库路径（格式：owner/repo），然后重新编译打包。</string>
+    <string name="update_error_title">无法检测更新</string>
+    <string name="update_no_release_message">未检测到已发布的 GitHub Release（或仓库尚未公开）。你也可以直接在浏览器中打开发布页查看。</string>
+    <string name="update_rate_limited_message">GitHub API 访问频率暂时受限，你可以直接在浏览器中打开 GitHub 发布页查看并下载。</string>
+    <string name="update_network_error_message">连接 GitHub 失败：%1$s\n\n你也可以尝试直接在浏览器中打开发布页。</string>
+
+    <!-- Settings: Advanced & Diagnostics -->
+    <string name="section_diagnostics_collapsed">高级与诊断 ▸</string>
+    <string name="section_diagnostics_expanded">高级与诊断 ▾</string>
+    <string name="btn_test_click_center">测试点击副屏中心</string>
+    <string name="btn_clear_log">清空日志</string>
+
+    <!-- Accessibility Setup Guide Bottom Sheet -->
+    <string name="guide_title">无障碍服务开启教程</string>
+    <string name="guide_subtitle">开启后即可在车机副屏绘制光标、注入触控手势与同屏直控</string>
+    <string name="guide_step1_title">解锁“受限设置”（Android 13 及以上）</string>
+    <string name="guide_step1_body">如果开启无障碍时系统弹窗提示“出于安全考虑，此设置目前不可用”：\n点下方【打开应用信息】→ 点击右上角“⋮”更多菜单（或页面底部）→ 选择【允许受限设置】并验证指纹/密码即可。</string>
+    <string name="guide_step2_title_default">开启「车屏触控服务」</string>
+    <string name="guide_step2_title_format">开启「车屏触控服务」（%s 机型路径）</string>
+    <string name="guide_step2_body_default">点下方【前往无障碍设置】→ 进入【已下载的应用 / 已安装的服务】→ 选择【车屏触控服务】→ 打开开关并确认授权。</string>
+    <string name="guide_step2_body_xiaomi">点下方【前往无障碍设置】→ 进入【已下载的应用】→ 选择【车屏触控服务】→ 打开开关并等待倒计时结束后点击确定。</string>
+    <string name="guide_step2_body_oppo">点下方【前往无障碍设置】→ 进入【已下载的应用】→ 选择【车屏触控服务】→ 打开开关并按提示确认授权。</string>
+    <string name="guide_step2_body_vivo">点下方【前往无障碍设置】→ 进入【已下载的服务】→ 选择【车屏触控服务】→ 打开开关并确认开启。</string>
+    <string name="guide_step2_body_honor">点下方【前往无障碍设置】→ 进入【已安装的服务】→ 选择【车屏触控服务】→ 打开开关并确认授权。</string>
+    <string name="guide_step2_body_samsung">点下方【前往无障碍设置】→ 进入【已安装的应用程序】→ 选择【车屏触控服务】→ 打开开关并允许权限。</string>
+    <string name="guide_step3_title">后台清理与按需开启说明</string>
+    <string name="guide_step3_body">从多任务页面上滑关闭本应用后，系统会自动关闭无障碍权限以保障安全，这是正常现象，下次使用时再开启即可。\n若希望免去重复开启：可在【应用信息 → 省电策略/耗电管理】中设为“无限制”，并在最近任务中锁定本应用，用完直接返回桌面即可。</string>
+    <string name="guide_btn_app_info">打开应用信息</string>
+    <string name="guide_btn_open_accessibility">前往无障碍设置</string>
+
+    <!-- Vendor Profiles & Compatibility Summary -->
+    <string name="vendor_oppo">OPPO Car+ 车联</string>
+    <string name="vendor_vivo">vivo Jovi InCar</string>
+    <string name="vendor_xiaomi">小米 CarWith</string>
+    <string name="vendor_honor">荣耀车联</string>
+    <string name="vendor_samsung">三星车联</string>
+    <string name="vendor_generic">通用安卓车联</string>
+
+    <string name="compat_tag_manual">（手动）</string>
+    <string name="compat_tag_auto">（自动）</string>
+    <string name="compat_device_line">设备系统：%1$s %2$s · Android %3$s (API %4$d)</string>
+    <string name="compat_vendor_line">车联方案：%1$s%2$s</string>
+    <string name="compat_comp_none">投屏组件：未检测到已知原厂车联组件（仍支持通用副屏）</string>
+    <string name="compat_comp_ready">投屏组件：已就绪 ✓ (%s)</string>
+    <string name="compat_comp_status">投屏组件：%s</string>
+    <string name="compat_status_disabled">%s (已停用)</string>
+    <string name="compat_status_missing">%s (未安装)</string>
+    <string name="compat_status_denied">%s (无权限读取)</string>
+    <string name="compat_list_separator">、</string>
+</resources>
